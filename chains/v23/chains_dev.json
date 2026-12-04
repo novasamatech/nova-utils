@@ -7932,8 +7932,8 @@
         ],
         "nodes": [
             {
-                "url": "wss://lite.sub.latent.to:443",
-                "name": "Latent Holdings (Lite) node"
+                "url": "wss://rpc.blockmachine.io",
+                "name": "BlockMachine (SN19) node"
             },
             {
                 "url": "wss://bittensor-finney.api.onfinality.io/public-ws",
@@ -7946,9 +7946,9 @@
         ],
         "explorers": [
             {
-                "name": "TaoApp",
-                "account": "https://tao.app/account/{address}",
-                "extrinsic": "https://tao.app/tx/{hash}"
+                "name": "taostats",
+                "account": "https://taostats.io/account/{address}",
+                "extrinsic": "https://taostats.io/transaction/{hash}"
             }
         ],
         "externalApi": {

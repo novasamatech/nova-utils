@@ -16,7 +16,6 @@
 |  12 | Robonomics         | https://robonomics.app/          | utilities            |
 |  13 | Snowbridge         | https://app.snowbridge.network/  | bridge               |
 |  14 | Subsquare          | https://polkadot.subsquare.io/   | governance           |
-|  15 | TAOApp             | https://tao.app/                 | utilities,dex        |
-|  16 | Taostats           | https://taostats.io              | utilities            |
+|  16 | taostats           | https://taostats.io              | utilities            |
 |  17 | Tensor Wallet      | https://tensorwallet.ca/         | utilities            |
 |  18 | WUD Universe       | https://wuduniverse.xyz/         | art                  |
