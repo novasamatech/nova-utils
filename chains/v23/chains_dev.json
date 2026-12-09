@@ -7938,6 +7938,14 @@
             {
                 "url": "wss://rpc.blockmachine.io",
                 "name": "Blockmachine node"
+            },
+            {
+                "url": "wss://bittensor-finney.api.onfinality.io/public-ws",
+                "name": "OnFinality (Archive) node"
+            },
+            {
+                "url": "wss://archive.chain.opentensor.ai:443",
+                "name": "Opentensor Fdn (Archive) node"
             }
         ],
         "explorers": [
