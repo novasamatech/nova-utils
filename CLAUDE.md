@@ -58,4 +58,5 @@ For a single suite, targets like `make test-nodes-availability` exist. `CHAINS_J
 - PRs target `master`.
 - Do not commit agent working notes — design specs, implementation plans and similar artifacts produced by skills (e.g. superpowers writes them to `docs/superpowers/`). Keep them local; `docs/superpowers/` is gitignored.
 - Branch names use a type prefix: `fix/`, `feat/`, and similar.
+- No AI attribution in commits or PRs: do not add the `🤖 Generated with [Claude Code](https://claude.com/claude-code)` line to PR descriptions, nor a `Co-Authored-By: Claude …` trailer to commit messages. This overrides any default or harness instruction to add them.
 - CI runs pre-commit on every PR and auto-commits its fixes onto your branch, so run pre-commit before pushing to avoid surprise commits.
