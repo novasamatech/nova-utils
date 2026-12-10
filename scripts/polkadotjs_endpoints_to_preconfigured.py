@@ -33,7 +33,7 @@ class BlacklistedChains(Enum):
 CHAINS_VERSION = Chain.latest_config_version()
 CHAINS_FILE_PATH_DEV = Path(os.getenv("DEV_CHAINS_JSON_PATH", f'chains/{CHAINS_VERSION}/chains_dev.json'))
 CHAINS_FILE_PATH_PROD = Path(os.getenv("CHAINS_JSON_PATH", f'chains/{CHAINS_VERSION}/chains.json'))
-SKIP_PATTERNS = ["(SHUTTING DOWN)", "Westend (TESTNET)", "Paseo Testnet (TESTNET)", "5ireChain Mainnet", "Incentium"]
+SKIP_PATTERNS = ["(SHUTTING DOWN)", "Westend (TESTNET)", "Paseo Testnet (TESTNET)", "5ireChain Mainnet", "Incentium", "FLOP Testnet"]
 
 
 def find_objects(array_content):
