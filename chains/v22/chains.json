@@ -14,14 +14,6 @@
         ],
         "nodes": [
             {
-                "url": "wss://rpc-polkadot-1.novasama-tech.org",
-                "name": "Novasama node"
-            },
-            {
-                "url": "wss://rpc-polkadot-2.novasama-tech.org",
-                "name": "Novasama node"
-            },
-            {
                 "url": "wss://apps-rpc.polkadot.io",
                 "name": "Public node",
                 "features": [
@@ -35,6 +27,22 @@
             {
                 "url": "wss://rpc-polkadot.luckyfriday.io",
                 "name": "LuckyFriday node"
+            },
+            {
+                "url": "wss://polkadot-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://polkadot.gatotech.network",
+                "name": "Gatotech node"
+            },
+            {
+                "url": "wss://polkadot-rpc.publicnode.com",
+                "name": "Allnodes node"
+            },
+            {
+                "url": "wss://rpc-polkadot.helixstreet.io",
+                "name": "Helixstreet node"
             }
         ],
         "explorers": [
@@ -120,14 +128,6 @@
         ],
         "nodes": [
             {
-                "url": "wss://rpc-kusama-1.novasama-tech.org",
-                "name": "Novasama node"
-            },
-            {
-                "url": "wss://rpc-kusama-2.novasama-tech.org",
-                "name": "Novasama node"
-            },
-            {
                 "url": "wss://apps-kusama-rpc.polkadot.io",
                 "name": "Public node",
                 "features": [
@@ -137,6 +137,22 @@
             {
                 "url": "wss://rpc-kusama.luckyfriday.io",
                 "name": "LuckyFriday node"
+            },
+            {
+                "url": "wss://kusama-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://kusama.gatotech.network",
+                "name": "Gatotech node"
+            },
+            {
+                "url": "wss://ksm-rpc.stakeworld.io",
+                "name": "Stakeworld node"
+            },
+            {
+                "url": "wss://rpc-kusama.helixstreet.io",
+                "name": "Helixstreet node"
             }
         ],
         "explorers": [
@@ -507,6 +523,10 @@
                 "name": "LuckyFriday node"
             },
             {
+                "url": "wss://people-polkadot.public.curie.radiumblock.co/ws",
+                "name": "Radium node"
+            },
+            {
                 "url": "wss://people-polkadot.rotko.net",
                 "name": "Rotko node"
             }
@@ -693,7 +713,6 @@
                 "assetId": 7,
                 "symbol": "KINT",
                 "precision": 12,
-                "priceId": "kintsugi",
                 "type": "orml",
                 "icon": "KINT.svg",
                 "typeExtras": {
@@ -760,7 +779,6 @@
                 "assetId": 12,
                 "symbol": "QTZ",
                 "precision": 18,
-                "priceId": "quartz",
                 "type": "orml",
                 "icon": "QTZ.svg",
                 "typeExtras": {
@@ -801,7 +819,6 @@
                 "assetId": 16,
                 "symbol": "CSM",
                 "precision": 12,
-                "priceId": "crust-storage-market",
                 "type": "orml",
                 "icon": "CSM.svg",
                 "typeExtras": {
@@ -829,7 +846,6 @@
                 "assetId": 18,
                 "symbol": "KMA",
                 "precision": 12,
-                "priceId": "calamari-network",
                 "type": "orml",
                 "icon": "KMA.svg",
                 "typeExtras": {
@@ -843,7 +859,6 @@
                 "assetId": 19,
                 "symbol": "TEER",
                 "precision": 12,
-                "priceId": "integritee",
                 "type": "orml",
                 "icon": "TEER.svg",
                 "typeExtras": {
@@ -870,7 +885,6 @@
                 "assetId": 21,
                 "symbol": "NEER",
                 "precision": 18,
-                "priceId": "metaverse-network-pioneer",
                 "type": "orml",
                 "icon": "NEER.svg",
                 "typeExtras": {
@@ -884,7 +898,6 @@
                 "assetId": 22,
                 "symbol": "BSX",
                 "precision": 12,
-                "priceId": "basilisk",
                 "type": "orml",
                 "icon": "BSX.svg",
                 "typeExtras": {
@@ -898,7 +911,6 @@
                 "assetId": 23,
                 "symbol": "AIR",
                 "precision": 18,
-                "priceId": "altair",
                 "type": "orml",
                 "icon": "AIR.svg",
                 "typeExtras": {
@@ -913,7 +925,6 @@
                 "symbol": "GENS",
                 "precision": 9,
                 "type": "orml",
-                "priceId": "genshiro",
                 "icon": "GENS.svg",
                 "typeExtras": {
                     "currencyIdScale": "0x050e00",
@@ -941,7 +952,6 @@
                 "symbol": "CRAB",
                 "precision": 18,
                 "type": "orml",
-                "priceId": "darwinia-crab-network",
                 "icon": "CRAB.svg",
                 "typeExtras": {
                     "currencyIdScale": "0x050d00",
@@ -1040,7 +1050,6 @@
                 "symbol": "xcaSEEDp",
                 "precision": 12,
                 "type": "statemine",
-                "priceId": "ausd-seed-acala",
                 "icon": "aSEEDp.svg",
                 "typeExtras": {
                     "assetId": "110021739665376159354538090254163045594",
@@ -1073,7 +1082,6 @@
                 "symbol": "xcINTR",
                 "precision": 10,
                 "type": "evm",
-                "priceId": "interlay",
                 "icon": "INTR.svg",
                 "typeExtras": {
                     "contractAddress": "0xFffFFFFF4C1cbCd97597339702436d4F18a375Ab"
@@ -1150,7 +1158,6 @@
                 "symbol": "xcEQ",
                 "precision": 9,
                 "type": "evm",
-                "priceId": "equilibrium-token",
                 "icon": "EQ.svg",
                 "typeExtras": {
                     "contractAddress": "0xFffFFfFf8f6267e040D8a0638C576dfBa4F0F6D6"
@@ -1236,7 +1243,6 @@
                 "assetId": 21,
                 "symbol": "xcvGLMR",
                 "precision": 18,
-                "priceId": "voucher-glmr",
                 "type": "evm",
                 "icon": "vGLMR.svg",
                 "typeExtras": {
@@ -1270,14 +1276,6 @@
             {
                 "url": "wss://wss.api.moonbeam.network",
                 "name": "Moonbeam Foundation node"
-            },
-            {
-                "url": "wss://moonbeam.ibp.network",
-                "name": "IBP1 node"
-            },
-            {
-                "url": "wss://moonbeam.dotters.network",
-                "name": "IBP2 node"
             },
             {
                 "url": "wss://moonbeam.public.curie.radiumblock.co/ws",
@@ -1485,7 +1483,6 @@
                 "assetId": 3,
                 "symbol": "xcKINT",
                 "precision": 12,
-                "priceId": "kintsugi",
                 "type": "evm",
                 "icon": "KINT.svg",
                 "typeExtras": {
@@ -1552,7 +1549,6 @@
                 "assetId": 9,
                 "symbol": "xcCSM",
                 "precision": 12,
-                "priceId": "crust-storage-market",
                 "type": "evm",
                 "icon": "CSM.svg",
                 "typeExtras": {
@@ -1584,7 +1580,6 @@
                 "assetId": 12,
                 "symbol": "xcKMA",
                 "precision": 12,
-                "priceId": "calamari-network",
                 "type": "evm",
                 "icon": "KMA.svg",
                 "typeExtras": {
@@ -1595,7 +1590,6 @@
                 "assetId": 13,
                 "symbol": "xcCRAB",
                 "precision": 18,
-                "priceId": "darwinia-crab-network",
                 "type": "evm",
                 "icon": "CRAB.svg",
                 "typeExtras": {
@@ -1606,7 +1600,6 @@
                 "assetId": 14,
                 "symbol": "xcTEER",
                 "precision": 12,
-                "priceId": "integritee",
                 "type": "evm",
                 "icon": "TEER.svg",
                 "typeExtras": {
@@ -1628,7 +1621,6 @@
                 "assetId": 16,
                 "symbol": "xcSDN",
                 "precision": 18,
-                "priceId": "shiden",
                 "type": "evm",
                 "icon": "SDN.svg",
                 "typeExtras": {
@@ -1682,7 +1674,6 @@
                 "symbol": "xcMGX",
                 "precision": 18,
                 "type": "evm",
-                "priceId": "mangata-x",
                 "icon": "MGX.svg",
                 "typeExtras": {
                     "contractAddress": "0xffFfFffF58d867EEa1Ce5126A4769542116324e9"
@@ -1693,7 +1684,6 @@
                 "symbol": "xcTUR",
                 "precision": 10,
                 "type": "evm",
-                "priceId": "turing-network",
                 "icon": "TUR.svg",
                 "typeExtras": {
                     "contractAddress": "0xfFffffFf6448d0746f2a66342B67ef9CAf89478E"
@@ -1787,8 +1777,7 @@
                 "assetId": 0,
                 "symbol": "SDN",
                 "precision": 18,
-                "icon": "SDN.svg",
-                "priceId": "shiden"
+                "icon": "SDN.svg"
             },
             {
                 "assetId": 1,
@@ -1843,7 +1832,6 @@
                 "symbol": "KINT",
                 "precision": 12,
                 "type": "statemine",
-                "priceId": "kintsugi",
                 "icon": "KINT.svg",
                 "typeExtras": {
                     "assetId": "18446744073709551622",
@@ -1879,7 +1867,6 @@
                 "symbol": "CSM",
                 "precision": 12,
                 "type": "statemine",
-                "priceId": "crust-storage-market",
                 "icon": "CSM.svg",
                 "typeExtras": {
                     "assetId": "18446744073709551624",
@@ -1943,6 +1930,10 @@
             {
                 "url": "wss://shiden-rpc.n.dwellir.com",
                 "name": "Dwellir node"
+            },
+            {
+                "url": "wss://shiden.public.curie.radiumblock.co/ws",
+                "name": "RadiumBlock node"
             }
         ],
         "explorers": [
@@ -2008,7 +1999,6 @@
                 "assetId": 3,
                 "symbol": "ZLK",
                 "precision": 18,
-                "priceId": "zenlink-network-token",
                 "type": "orml",
                 "icon": "ZLK.svg",
                 "typeExtras": {
@@ -2200,7 +2190,6 @@
                 "assetId": 0,
                 "symbol": "BSX",
                 "precision": 12,
-                "priceId": "basilisk",
                 "icon": "BSX.svg",
                 "buyProviders": {
                     "banxa": {
@@ -2317,14 +2306,13 @@
     {
         "chainId": "aa3876c1dc8a1afcc2e9a685a49ff7704cfd36ad8c90bf2702b9d1b00cc40011",
         "parentId": "b0a8d493285c2df73290dfb7e61f870f17b41801197a149ca93654499ea3dafe",
-        "name": "Altair (PAUSED)",
+        "name": "Altair",
         "assets": [
             {
                 "assetId": 0,
                 "symbol": "AIR",
                 "precision": 18,
-                "icon": "AIR.svg",
-                "priceId": "altair"
+                "icon": "AIR.svg"
             }
         ],
         "nodes": [
@@ -2363,7 +2351,6 @@
                 "assetId": 0,
                 "symbol": "EDG",
                 "precision": 18,
-                "priceId": "edgeware",
                 "icon": "EDG.svg"
             }
         ],
@@ -2392,7 +2379,6 @@
             {
                 "assetId": 0,
                 "symbol": "KILT",
-                "priceId": "kilt-protocol",
                 "icon": "KILT.svg",
                 "precision": 15,
                 "buyProviders": {
@@ -2404,14 +2390,6 @@
             }
         ],
         "nodes": [
-            {
-                "url": "wss://kilt.ibp.network",
-                "name": "IBP1 node"
-            },
-            {
-                "url": "wss://kilt.dotters.network",
-                "name": "IBP2 node"
-            },
             {
                 "url": "wss://spiritnet.kilt.io/",
                 "name": "KILT Protocol node"
@@ -2446,7 +2424,6 @@
             {
                 "assetId": 0,
                 "symbol": "QTZ",
-                "priceId": "quartz",
                 "icon": "QTZ.svg",
                 "precision": 18
             }
@@ -2493,7 +2470,6 @@
                 "assetId": 1,
                 "symbol": "LDOT",
                 "precision": 10,
-                "priceId": "liquid-staking-dot",
                 "type": "orml",
                 "icon": "LDOT.svg",
                 "typeExtras": {
@@ -2507,7 +2483,6 @@
                 "assetId": 2,
                 "symbol": "aSEEDp",
                 "precision": 12,
-                "priceId": "ausd-seed-acala",
                 "type": "orml",
                 "icon": "aSEEDp.svg",
                 "typeExtras": {
@@ -2603,7 +2578,6 @@
                 "symbol": "INTR",
                 "precision": 10,
                 "type": "orml",
-                "priceId": "interlay",
                 "icon": "INTR.svg",
                 "typeExtras": {
                     "currencyIdScale": "0x050400",
@@ -2630,7 +2604,6 @@
                 "assetId": 11,
                 "symbol": "EQ",
                 "precision": 9,
-                "priceId": "equilibrium-token",
                 "type": "orml",
                 "icon": "EQ.svg",
                 "typeExtras": {
@@ -2725,6 +2698,10 @@
             {
                 "url": "wss://acala-rpc-3.aca-api.network/ws",
                 "name": "Acala Foundation 3 node"
+            },
+            {
+                "url": "wss://acala-rpc.n.dwellir.com",
+                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -2808,7 +2785,6 @@
                 "symbol": "INTR",
                 "precision": 10,
                 "type": "statemine",
-                "priceId": "interlay",
                 "icon": "INTR.svg",
                 "typeExtras": {
                     "assetId": "18446744073709551621",
@@ -2844,7 +2820,6 @@
                 "symbol": "LDOT",
                 "precision": 10,
                 "type": "statemine",
-                "priceId": "liquid-staking-dot",
                 "icon": "LDOT.svg",
                 "typeExtras": {
                     "assetId": "18446744073709551618",
@@ -2856,7 +2831,6 @@
                 "symbol": "aSEEDp",
                 "precision": 12,
                 "type": "statemine",
-                "priceId": "ausd-seed-acala",
                 "icon": "aSEEDp.svg",
                 "typeExtras": {
                     "assetId": "18446744073709551617",
@@ -2934,8 +2908,8 @@
                 "name": "Dwellir node"
             },
             {
-                "url": "wss://astar.api.onfinality.io/public-ws",
-                "name": "OnFinality node"
+                "url": "wss://astar.public.curie.radiumblock.co/ws",
+                "name": "RadiumBlock node"
             }
         ],
         "explorers": [
@@ -3014,7 +2988,6 @@
                 "assetId": 3,
                 "symbol": "DED",
                 "precision": 10,
-                "priceId": "dot-is-ded",
                 "type": "statemine",
                 "icon": "DED.svg",
                 "typeExtras": {
@@ -3255,7 +3228,6 @@
                 "assetId": 26,
                 "symbol": "MPC",
                 "precision": 12,
-                "priceId": "my-paqman-coin",
                 "icon": "MPC.png",
                 "type": "statemine",
                 "typeExtras": {
@@ -3266,19 +3238,39 @@
                 "assetId": 27,
                 "symbol": "DON",
                 "precision": 12,
-                "priceId": "paydon",
                 "icon": "DON.png",
                 "type": "statemine",
                 "typeExtras": {
                     "assetId": "50000111"
                 }
+            },
+            {
+                "assetId": 28,
+                "symbol": "HOLLAR",
+                "precision": 18,
+                "priceId": "hydrated-dollar",
+                "type": "statemine",
+                "icon": "HOLLAR.svg",
+                "typeExtras": {
+                    "assetId": "0x010200c91f057903",
+                    "palletName": "ForeignAssets",
+                    "isSufficient": true
+                }
+            },
+            {
+                "assetId": 29,
+                "symbol": "dotUSD",
+                "precision": 6,
+                "priceId": "dotusd",
+                "type": "statemine",
+                "icon": "dotUSD.svg",
+                "typeExtras": {
+                    "assetId": "7873",
+                    "isSufficient": true
+                }
             }
         ],
         "nodes": [
-            {
-                "url": "wss://rpc-assethub.novasama-tech.org",
-                "name": "Novasama node"
-            },
             {
                 "url": "wss://asset-hub-polkadot-rpc.n.dwellir.com",
                 "name": "Dwellir node"
@@ -3286,6 +3278,18 @@
             {
                 "url": "wss://asset-hub-polkadot.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://polkadot-asset-hub-rpc.polkadot.io",
+                "name": "Parity node"
+            },
+            {
+                "url": "wss://rpc-asset-hub-polkadot.stakeworld.io",
+                "name": "Stakeworld node"
+            },
+            {
+                "url": "wss://rpc-asset-hub-polkadot.luckyfriday.io",
+                "name": "LuckyFriday node"
             }
         ],
         "explorers": [
@@ -3474,7 +3478,6 @@
                 "symbol": "KINT",
                 "precision": 12,
                 "type": "orml",
-                "priceId": "kintsugi",
                 "icon": "KINT.svg",
                 "typeExtras": {
                     "currencyIdScale": "0x000c",
@@ -3671,7 +3674,6 @@
                 "assetId": 0,
                 "symbol": "PICA",
                 "precision": 12,
-                "priceId": "picasso",
                 "icon": "PICA.svg"
             },
             {
@@ -3745,7 +3747,6 @@
                     "parachain"
                 ],
                 "precision": 10,
-                "priceId": "zeitgeist",
                 "icon": "ZTG.svg"
             }
         ],
@@ -3798,7 +3799,6 @@
                 "assetId": 0,
                 "symbol": "SUB",
                 "precision": 10,
-                "priceId": "subsocial",
                 "icon": "SUB.svg"
             }
         ],
@@ -3832,7 +3832,6 @@
                 "assetId": 0,
                 "symbol": "CSM",
                 "precision": 12,
-                "priceId": "crust-storage-market",
                 "icon": "CSM.svg"
             }
         ],
@@ -3881,7 +3880,6 @@
                 "assetId": 0,
                 "symbol": "TEER",
                 "precision": 12,
-                "priceId": "integritee",
                 "icon": "TEER.svg"
             }
         ],
@@ -4065,7 +4063,6 @@
                 "assetId": 7,
                 "symbol": "ZTG",
                 "precision": 10,
-                "priceId": "zeitgeist",
                 "type": "orml",
                 "icon": "ZTG.svg",
                 "typeExtras": {
@@ -4205,7 +4202,6 @@
                 "assetId": 17,
                 "symbol": "INTR",
                 "precision": 10,
-                "priceId": "interlay",
                 "icon": "INTR.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -4219,7 +4215,6 @@
                 "assetId": 18,
                 "symbol": "SUB",
                 "precision": 10,
-                "priceId": "subsocial",
                 "icon": "SUB.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -4370,7 +4365,6 @@
                 "assetId": 29,
                 "symbol": "DED",
                 "precision": 10,
-                "priceId": "dot-is-ded",
                 "type": "orml",
                 "icon": "DED.svg",
                 "typeExtras": {
@@ -4437,7 +4431,6 @@
                 "symbol": "KILT",
                 "precision": 15,
                 "type": "orml",
-                "priceId": "kilt-protocol",
                 "icon": "KILT.svg",
                 "typeExtras": {
                     "currencyIdScale": "0x1c000000",
@@ -4858,7 +4851,7 @@
                 "assetId": 65,
                 "symbol": "HOLLAR",
                 "precision": 18,
-                "priceId": "tether",
+                "priceId": "hydrated-dollar",
                 "type": "orml-hydration-evm",
                 "icon": "HOLLAR.svg",
                 "typeExtras": {
@@ -4981,10 +4974,6 @@
         ],
         "nodes": [
             {
-                "url": "wss://rpc-hydra.novasama-tech.org",
-                "name": "Novasama node"
-            },
-            {
                 "url": "wss://hydration-rpc.n.dwellir.com",
                 "name": "Dwellir node"
             },
@@ -4993,19 +4982,28 @@
                 "name": "Neckwork node"
             },
             {
+                "url": "wss://node-sparrow-1.sparrow.shadow-senate.com",
+                "name": "Sparrow node"
+            },
+            {
                 "url": "wss://hdx.tarn.hydration.cloud",
                 "name": "Tarn node"
             },
             {
                 "url": "wss://hydration.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://rpc.hydradx.cloud",
+                "name": "Galactic Council node"
             }
         ],
         "explorers": [
             {
-                "name": "Subscan",
-                "extrinsic": "https://hydration.subscan.io/extrinsic/{hash}",
-                "account": "https://hydration.subscan.io/account/{address}"
+                "name": "Neckwork",
+                "extrinsic": "https://hydration-explorer.neckwork.net/extrinsic/{hash}",
+                "account": "https://hydration-explorer.neckwork.net/account/{address}",
+                "event": "https://hydration-explorer.neckwork.net/event/{event}"
             }
         ],
         "externalApi": {
@@ -5034,7 +5032,7 @@
         "additional": {
             "feeViaRuntimeCall": true,
             "supportsGenericLedgerApp": true,
-            "defaultBlockTime": 6000
+            "defaultBlockTime": 2000
         },
         "legacyAddressPrefix": 63
     },
@@ -5047,7 +5045,6 @@
                 "assetId": 0,
                 "symbol": "INTR",
                 "precision": 10,
-                "priceId": "interlay",
                 "icon": "INTR.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -5095,7 +5092,6 @@
                 "assetId": 3,
                 "symbol": "KINT",
                 "precision": 12,
-                "priceId": "kintsugi",
                 "icon": "KINT.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -5137,7 +5133,6 @@
                 "assetId": 6,
                 "symbol": "LDOT",
                 "precision": 10,
-                "priceId": "liquid-staking-dot",
                 "icon": "LDOT.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -5439,7 +5434,6 @@
             {
                 "assetId": 0,
                 "symbol": "PDEX",
-                "priceId": "polkadex",
                 "staking": [
                     "relaychain"
                 ],
@@ -5510,7 +5504,6 @@
                 "assetId": 6,
                 "symbol": "DED",
                 "precision": 12,
-                "priceId": "dot-is-ded",
                 "type": "statemine",
                 "icon": "DED.svg",
                 "typeExtras": {
@@ -5546,6 +5539,10 @@
             {
                 "url": "wss://so.polkadex.ee",
                 "name": "PolkadexSup node"
+            },
+            {
+                "url": "wss://polkadex.public.curie.radiumblock.co/ws",
+                "name": "RadiumBlock node"
             }
         ],
         "externalApi": {
@@ -5712,7 +5709,6 @@
                 "assetId": 6,
                 "symbol": "vGLMR",
                 "precision": 18,
-                "priceId": "voucher-glmr",
                 "type": "orml",
                 "icon": "vGLMR.svg",
                 "typeExtras": {
@@ -5945,7 +5941,6 @@
             {
                 "assetId": 0,
                 "symbol": "MGX",
-                "priceId": "mangata-x",
                 "precision": 18,
                 "icon": "MGX.svg",
                 "type": "orml",
@@ -5988,7 +5983,6 @@
                 "assetId": 3,
                 "symbol": "TUR",
                 "precision": 10,
-                "priceId": "turing-network",
                 "icon": "TUR.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -6030,7 +6024,6 @@
                 "assetId": 6,
                 "symbol": "ZLK",
                 "precision": 18,
-                "priceId": "zenlink-network-token",
                 "icon": "ZLK.svg",
                 "type": "orml",
                 "typeExtras": {
@@ -6406,7 +6399,6 @@
                 "assetId": 0,
                 "symbol": "MYRIA",
                 "precision": 18,
-                "priceId": "myriad-social",
                 "icon": "MYRIA.svg"
             }
         ],
@@ -6864,7 +6856,6 @@
             {
                 "assetId": 0,
                 "symbol": "SAMA",
-                "priceId": "exosama-network",
                 "type": "evmNative",
                 "icon": "SAMA.svg",
                 "precision": 18
@@ -6945,13 +6936,14 @@
         "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Bittensor.svg",
         "addressPrefix": 42,
         "additional": {
+            "defaultBlockTime": 12000,
             "supportsGenericLedgerApp": true
         }
     },
     {
         "chainId": "e358eb1d11b31255a286c12e44fe6780b7edb171d657905a97e39f71d9c6c3ee",
         "parentId": "91b171bb158e2d3848fa23a9f1c25182fb8e20313b2c1eb49219da7a70ce90c3",
-        "name": "Ajuna (PAUSED)",
+        "name": "Ajuna",
         "assets": [
             {
                 "assetId": 0,
@@ -6994,7 +6986,6 @@
                 "assetId": 0,
                 "symbol": "P3D",
                 "precision": 12,
-                "priceId": "3dpass",
                 "icon": "P3D.svg"
             }
         ],
@@ -7002,6 +6993,10 @@
             {
                 "url": "wss://rpc.3dpass.org",
                 "name": "3DPass node"
+            },
+            {
+                "url": "wss://rpc.p3d.top",
+                "name": "Lzmz node"
             }
         ],
         "explorers": [
@@ -7237,6 +7232,10 @@
         ],
         "nodes": [
             {
+                "url": "wss://rpc-anchor-1-mainnet-az-ue1.giantprotocol.org:443",
+                "name": "Anchor node 1"
+            },
+            {
                 "url": "wss://rpc-anchor-2-mainnet-az-ue1.giantprotocol.org:443",
                 "name": "Anchor node 2"
             }
@@ -7370,6 +7369,10 @@
         ],
         "nodes": [
             {
+                "url": "wss://collectives.public.curie.radiumblock.co/ws",
+                "name": "Radium node"
+            },
+            {
                 "url": "wss://dot-rpc.stakeworld.io/collectives",
                 "name": "Stakeworld node"
             },
@@ -7415,7 +7418,6 @@
                 "assetId": 0,
                 "symbol": "KREST",
                 "precision": 18,
-                "priceId": "krest",
                 "icon": "KREST.svg"
             }
         ],
@@ -7476,12 +7478,11 @@
     },
     {
         "chainId": "6b5e488e0fa8f9821110d5c13f4c468abcd43ce5e297e62b34c53c3346465956",
-        "name": "Joystream (PAUSED)",
+        "name": "Joystream",
         "assets": [
             {
                 "assetId": 0,
                 "symbol": "JOY",
-                "priceId": "joystream",
                 "precision": 10,
                 "icon": "JOY.svg"
             }
@@ -7517,7 +7518,6 @@
             {
                 "assetId": 0,
                 "symbol": "DOCK",
-                "priceId": "dock",
                 "precision": 6,
                 "icon": "DOCK.svg"
             }
@@ -7633,42 +7633,6 @@
         "addressPrefix": 42
     },
     {
-        "chainId": "31a7d8914fb31c249b972f18c115f1e22b4b039abbcb03c73b6774c5642f9efe",
-        "parentId": "91b171bb158e2d3848fa23a9f1c25182fb8e20313b2c1eb49219da7a70ce90c3",
-        "name": "InvArch (PAUSED)",
-        "assets": [
-            {
-                "assetId": 0,
-                "symbol": "VARCH",
-                "precision": 12,
-                "icon": "VARCH.svg"
-            }
-        ],
-        "nodes": [
-            {
-                "url": "wss://invarch.ibp.network",
-                "name": "IBP1 node"
-            },
-            {
-                "url": "wss://invarch.dotters.network",
-                "name": "IBP2 node"
-            }
-        ],
-        "explorers": [
-            {
-                "name": "Statescan",
-                "account": "https://invarch.statescan.io/#/accounts/{address}",
-                "event": "https://invarch.statescan.io/#/events/{event}",
-                "extrinsic": "https://invarch.statescan.io/#/extrinsics/{hash}"
-            }
-        ],
-        "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/InvArch.svg",
-        "addressPrefix": 117,
-        "additional": {
-            "supportsGenericLedgerApp": true
-        }
-    },
-    {
         "chainId": "f3c7ad88f6a80f366c4be216691411ef0622e8b809b1046ea297ef106058d4eb",
         "parentId": "91b171bb158e2d3848fa23a9f1c25182fb8e20313b2c1eb49219da7a70ce90c3",
         "name": "Manta Atlantic",
@@ -7758,6 +7722,10 @@
                 "name": "Manta rpc 1 node"
             },
             {
+                "url": "https://1rpc.io/manta",
+                "name": "Manta rpc 2 node"
+            },
+            {
                 "url": "wss://pacific-rpc.manta.network/ws",
                 "name": "Manta wss node"
             }
@@ -7840,7 +7808,6 @@
                 "assetId": 0,
                 "symbol": "CGT",
                 "precision": 18,
-                "priceId": "curio-governance",
                 "icon": "CGT.svg"
             }
         ],
@@ -8008,7 +7975,6 @@
                 "assetId": 0,
                 "symbol": "BRIDGE",
                 "precision": 12,
-                "priceId": "hyperbridge-2",
                 "icon": "BRIDGE.svg"
             }
         ],
@@ -8428,7 +8394,6 @@
                 "assetId": 0,
                 "symbol": "LAOS",
                 "precision": 18,
-                "priceId": "laos-network",
                 "icon": "LAOS.svg"
             }
         ],
@@ -8649,7 +8614,6 @@
                 "assetId": 0,
                 "symbol": "TNT",
                 "precision": 18,
-                "priceId": "tangle-network",
                 "icon": "TNT.svg"
             }
         ],
@@ -8784,7 +8748,6 @@
                 "assetId": 0,
                 "symbol": "AGC",
                 "precision": 18,
-                "priceId": "argocoin-2",
                 "icon": "AGC.svg"
             }
         ],
@@ -8812,7 +8775,6 @@
                 "assetId": 0,
                 "symbol": "TANSSI",
                 "precision": 12,
-                "priceId": "tanssi",
                 "icon": "TANSSI.svg"
             }
         ],
@@ -8834,55 +8796,6 @@
         "additional": {
             "supportsGenericLedgerApp": true
         }
-    },
-    {
-        "chainId": "eip155:420420422",
-        "name": "Polkadot Hub TestNet (PAUSED)",
-        "assets": [
-            {
-                "assetId": 0,
-                "symbol": "PAS",
-                "type": "evmNative",
-                "icon": "PAS.svg",
-                "precision": 18
-            }
-        ],
-        "nodeSelectionStrategy": "uniform",
-        "nodes": [
-            {
-                "url": "https://testnet-passet-hub-eth-rpc.polkadot.io",
-                "name": "Polkadot Hub rpc node"
-            },
-            {
-                "url": "wss://passet-hub-paseo.ibp.network",
-                "name": "Polkadot Hub wss node"
-            }
-        ],
-        "explorers": [
-            {
-                "name": "Blockscan",
-                "extrinsic": "https://blockscout-passet-hub.parity-testnet.parity.io/tx/{hash}",
-                "account": "https://blockscout-passet-hub.parity-testnet.parity.io/address/{address}"
-            }
-        ],
-        "externalApi": {
-            "history": [
-                {
-                    "type": "etherscan",
-                    "url": "https://blockscout-passet-hub.parity-testnet.parity.io/api/v2/",
-                    "parameters": {
-                        "assetType": "evm"
-                    }
-                }
-            ]
-        },
-        "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Paseo_Testnet.svg",
-        "addressPrefix": 420420422,
-        "options": [
-            "ethereumBased",
-            "noSubstrateRuntime",
-            "testnet"
-        ]
     },
     {
         "chainId": "4b5f95eefedf0d0fb514339edc24d2d411310520f687b4146145bcedb99885b9",

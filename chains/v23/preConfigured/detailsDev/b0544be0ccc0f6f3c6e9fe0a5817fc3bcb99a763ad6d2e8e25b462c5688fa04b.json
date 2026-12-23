@@ -1,0 +1,23 @@
+{
+    "chainId": "b0544be0ccc0f6f3c6e9fe0a5817fc3bcb99a763ad6d2e8e25b462c5688fa04b",
+    "name": "Incentium",
+    "assets": [
+        {
+            "assetId": 0,
+            "symbol": "ICT",
+            "precision": 9,
+            "icon": "Default.svg"
+        }
+    ],
+    "nodes": [
+        {
+            "url": "wss://rpc.incentium.org",
+            "name": "Incentium node"
+        },
+        {
+            "url": "wss://rpc2.incentium.org",
+            "name": "Incentium node 2"
+        }
+    ],
+    "addressPrefix": 42
+}
