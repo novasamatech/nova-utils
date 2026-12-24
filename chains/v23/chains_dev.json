@@ -3075,7 +3075,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 12000
+        }
     },
     {
         "chainId": "eip155:11155111",
@@ -3120,7 +3123,10 @@
             "testnet",
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 12000
+        }
     },
     {
         "chainId": "eip155:5",
@@ -8004,7 +8010,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 1500
+        }
     },
     {
         "chainId": "eip155:2109",
@@ -8445,7 +8454,10 @@
             "testnet",
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 1000
+        }
     },
     {
         "chainId": "eip155:56",
@@ -8524,7 +8536,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 1000
+        }
     },
     {
         "chainId": "c9824829d23066e7dd92b80cfef52559c7692866fcfc3530e737e3fe01410eef",
@@ -9249,7 +9264,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 5000
+        }
     },
     {
         "chainId": "eip155:592",
@@ -9291,7 +9309,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 6000
+        }
     },
     {
         "chainId": "eip155:2031",
@@ -9620,7 +9641,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 10000
+        }
     },
     {
         "chainId": "0441383e31d1266a92b4cb2ddd4c2e3661ac476996db7e5844c52433b81fe782",
@@ -10255,7 +10279,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 1000
+        }
     },
     {
         "chainId": "eip155:324",
@@ -10317,7 +10344,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 6000
+        }
     },
     {
         "chainId": "dd954cbf4000542ef1a15bca509cd89684330bee5e23766c527cdb0d7275e9c2",
