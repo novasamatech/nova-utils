@@ -347,8 +347,7 @@
             "feeViaRuntimeCall": true,
             "supportsGenericLedgerApp": true,
             "timelineChain": "e143f23803ac50e8f6f8e62695d1ce9e4e1d68aa36c1cd2cfd15340213f3423e",
-            "sessionsPerEra": 7,
-            "disabledCheckMetadataHash": true
+            "sessionsPerEra": 7
         }
     },
     {
@@ -3915,7 +3914,8 @@
         "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Robonomics.svg",
         "addressPrefix": 32,
         "additional": {
-            "feeViaRuntimeCall": true
+            "feeViaRuntimeCall": true,
+            "supportsGenericLedgerApp": true
         }
     },
     {
@@ -6654,7 +6654,8 @@
         ],
         "additional": {
             "themeColor": "#1F78FF",
-            "stakingWiki": "https://docs.novawallet.io/nova-wallet-wiki/staking/parachains-and-solochains"
+            "stakingWiki": "https://docs.novawallet.io/nova-wallet-wiki/staking/parachains-and-solochains",
+            "supportsGenericLedgerApp": true
         }
     },
     {
@@ -7156,7 +7157,8 @@
         "addressPrefix": 12,
         "additional": {
             "themeColor": "#EB2B6C",
-            "stakingWiki": "https://docs.novawallet.io/nova-wallet-wiki/staking/parachains-and-solochains"
+            "stakingWiki": "https://docs.novawallet.io/nova-wallet-wiki/staking/parachains-and-solochains",
+            "supportsGenericLedgerApp": true
         }
     },
     {
@@ -7661,7 +7663,10 @@
             ]
         },
         "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Aventus.svg",
-        "addressPrefix": 42
+        "addressPrefix": 42,
+        "additional": {
+            "supportsGenericLedgerApp": true
+        }
     },
     {
         "chainId": "4319cc49ee79495b57a1fec4d2bd43f59052dcc690276de566c2691d6df4f7b8",
@@ -9742,7 +9747,10 @@
             ]
         },
         "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Curio.svg",
-        "addressPrefix": 777
+        "addressPrefix": 777,
+        "additional": {
+            "supportsGenericLedgerApp": true
+        }
     },
     {
         "chainId": "d3d2f3a3495dc597434a99d7d449ebad6616db45e4e4f178f31cc6fa14378b70",
@@ -10146,7 +10154,9 @@
         ],
         "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Westend_People.svg",
         "addressPrefix": 42,
-        "additional": {},
+        "additional": {
+            "supportsGenericLedgerApp": true
+        },
         "options": [
             "testnet"
         ]
@@ -10644,6 +10654,9 @@
         "types": {
             "url": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/chains/v2/types/jamton.json",
             "overridesCommon": true
+        },
+        "additional": {
+            "supportsGenericLedgerApp": true
         }
     },
     {
@@ -10680,7 +10693,10 @@
         "addressPrefix": 42,
         "options": [
             "testnet"
-        ]
+        ],
+        "additional": {
+            "supportsGenericLedgerApp": true
+        }
     },
     {
         "chainId": "44f68476df71ebf765b630bf08dc1e0fedb2bf614a1aa0563b3f74f20e47b3e0",
@@ -11051,7 +11067,8 @@
             "testnet"
         ],
         "additional": {
-            "themeColor": "#00B4D8"
+            "themeColor": "#00B4D8",
+            "supportsGenericLedgerApp": true
         }
     }
 ]
