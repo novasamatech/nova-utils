@@ -1441,7 +1441,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 12000
+        }
     },
     {
         "chainId": "401a1f9dca3da46f5c4091016c8a2f26dcea05865116b286f60f668207d1474b",
@@ -7605,7 +7608,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 5000
+        }
     },
     {
         "chainId": "5a51e04b88a4784d205091aa7bada002f3e5da3045e5b05655ee4db2589c33b5",
@@ -7767,7 +7773,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 10000
+        }
     },
     {
         "chainId": "d8761d3c88f26dc12875c00d3165f7d67243d56fc85b4cf19937601a7916e5a9",
@@ -8189,7 +8198,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 1000
+        }
     },
     {
         "chainId": "eip155:324",
@@ -8251,7 +8263,10 @@
         "options": [
             "ethereumBased",
             "noSubstrateRuntime"
-        ]
+        ],
+        "additional": {
+            "defaultBlockTime": 6000
+        }
     },
     {
         "chainId": "dd954cbf4000542ef1a15bca509cd89684330bee5e23766c527cdb0d7275e9c2",
