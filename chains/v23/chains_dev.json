@@ -202,8 +202,12 @@
                 "name": "Parity node"
             },
             {
-                "url": "wss://westend.public.curie.radiumblock.co/ws",
-                "name": "RadiumBlock node"
+                "url": "wss://westend-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://westend.rotko.net",
+                "name": "Rotko node"
             }
         ],
         "explorers": [
@@ -275,20 +279,8 @@
         ],
         "nodes": [
             {
-                "url": "wss://asset-hub-westend-rpc.dwellir.com",
-                "name": "Dwellir"
-            },
-            {
-                "url": "wss://westmint-rpc-tn.dwellir.com",
-                "name": "Dwellir Tunisia"
-            },
-            {
                 "url": "wss://westend-asset-hub-rpc.polkadot.io",
                 "name": "Parity"
-            },
-            {
-                "url": "wss://asset-hub-westend.rpc.permanence.io",
-                "name": "Permanence DAO EU"
             }
         ],
         "explorers": [
@@ -473,6 +465,10 @@
             {
                 "url": "wss://asset-hub-kusama.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://ksm-rpc.stakeworld.io/assethub",
+                "name": "Stakeworld node"
             }
         ],
         "explorers": [
@@ -2089,10 +2085,6 @@
             }
         ],
         "nodes": [
-            {
-                "url": "wss://basilisk-rpc.n.dwellir.com",
-                "name": "Dwellir node"
-            },
             {
                 "url": "wss://rpc.basilisk.cloud",
                 "name": "Basilisk node"
@@ -3747,6 +3739,10 @@
             {
                 "url": "wss://rpc-asset-hub-polkadot.luckyfriday.io",
                 "name": "LuckyFriday node"
+            },
+            {
+                "url": "wss://rpc-asset-hub-polkadot.helixstreet.io",
+                "name": "Helixstreet node"
             }
         ],
         "explorers": [
@@ -3939,6 +3935,14 @@
             {
                 "url": "wss://encointer-kusama.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://encointer-kusama-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://rpc-encointer-kusama.luckyfriday.io",
+                "name": "LuckyFriday node"
             }
         ],
         "explorers": [
@@ -5327,10 +5331,6 @@
                 "name": "Tarn node"
             },
             {
-                "url": "wss://hydration.rotko.net",
-                "name": "Rotko node"
-            },
-            {
                 "url": "wss://rpc.hydradx.cloud",
                 "name": "Galactic Council node"
             }
@@ -6274,6 +6274,10 @@
             {
                 "url": "wss://eu.bifrost-polkadot-rpc.liebi.com/ws",
                 "name": "LiebiEU node"
+            },
+            {
+                "url": "wss://us.bifrost-polkadot-rpc.liebi.com/ws",
+                "name": "Liebi US node"
             }
         ],
         "explorers": [
@@ -7283,6 +7287,10 @@
             {
                 "url": "wss://rpc-hetzner.xx.network",
                 "name": "xx Foundation 2 node"
+            },
+            {
+                "url": "wss://xxnetwork-rpc.n.dwellir.com",
+                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -8153,10 +8161,6 @@
             {
                 "url": "wss://rpc.darwinia.network",
                 "name": "Darwinia node"
-            },
-            {
-                "url": "wss://darwinia-rpc.darwiniacommunitydao.xyz",
-                "name": "Darwinia Community node"
             }
         ],
         "explorers": [
@@ -8293,6 +8297,10 @@
             {
                 "url": "wss://rpc.vara-network.io",
                 "name": "Gear Tech node 2"
+            },
+            {
+                "url": "wss://archive-rpc.vara.network",
+                "name": "Gear Tech archive node"
             }
         ],
         "explorers": [
@@ -8574,6 +8582,18 @@
             {
                 "url": "wss://bridge-hub-polkadot.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://bridge-hub-polkadot-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://rpc-bridge-hub-polkadot.luckyfriday.io",
+                "name": "LuckyFriday node"
+            },
+            {
+                "url": "wss://polkadot-bridge-hub-rpc.polkadot.io",
+                "name": "Parity node"
             }
         ],
         "explorers": [
@@ -8625,6 +8645,18 @@
             {
                 "url": "wss://bridge-hub-kusama.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://bridge-hub-kusama-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://rpc-bridge-hub-kusama.luckyfriday.io",
+                "name": "LuckyFriday node"
+            },
+            {
+                "url": "wss://kusama-bridge-hub-rpc.polkadot.io",
+                "name": "Parity node"
             }
         ],
         "explorers": [
@@ -8676,6 +8708,14 @@
             {
                 "url": "wss://collectives-polkadot.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://collectives-polkadot-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://polkadot-collectives-rpc.polkadot.io",
+                "name": "Parity node"
             }
         ],
         "explorers": [
@@ -8746,6 +8786,14 @@
             {
                 "url": "wss://people-polkadot.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://people-polkadot-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://rpc-people-polkadot.helixstreet.io",
+                "name": "Helixstreet node"
             }
         ],
         "explorers": [
@@ -8799,6 +8847,18 @@
             {
                 "url": "wss://people-kusama.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://people-kusama-rpc.n.dwellir.com",
+                "name": "Dwellir node"
+            },
+            {
+                "url": "wss://rpc-people-kusama.helixstreet.io",
+                "name": "Helixstreet node"
+            },
+            {
+                "url": "wss://rpc-people-kusama.luckyfriday.io",
+                "name": "LuckyFriday node"
             }
         ],
         "explorers": [
@@ -9168,6 +9228,10 @@
             {
                 "url": "wss://rpc.matrix.blockchain.enjin.io",
                 "name": "Enjin node"
+            },
+            {
+                "url": "wss://enjin-matrix-rpc.n.dwellir.com",
+                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -9273,10 +9337,6 @@
             {
                 "url": "https://astar.public.blastapi.io",
                 "name": "Blast node"
-            },
-            {
-                "url": "https://astar-rpc.dwellir.com",
-                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -9482,6 +9542,10 @@
             {
                 "url": "wss://public-rpc.mainnet.energywebx.com/",
                 "name": "Energywebx node"
+            },
+            {
+                "url": "wss://wnp-rpc.mainnet.energywebx.com",
+                "name": "Energy Web node 2"
             }
         ],
         "explorers": [
@@ -9548,10 +9612,6 @@
             {
                 "url": "wss://rpc.crust.network",
                 "name": "Crust node"
-            },
-            {
-                "url": "wss://crust-mainnet-rpc.dwellir.com",
-                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -9636,14 +9696,6 @@
         ],
         "nodes": [
             {
-                "url": "wss://westend-bridge-hub-rpc.dwellir.com",
-                "name": "Dwellir node"
-            },
-            {
-                "url": "wss://westend-bridge-hub-rpc-tn.dwellir.com",
-                "name": "Dwellir Tunisia node"
-            },
-            {
                 "url": "wss://westend-bridge-hub-rpc.polkadot.io",
                 "name": "Parity node"
             }
@@ -9676,6 +9728,10 @@
             {
                 "url": "wss://rpc.relay.blockchain.enjin.io",
                 "name": "Enjin node"
+            },
+            {
+                "url": "wss://enjin-relay-rpc.n.dwellir.com",
+                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -9995,8 +10051,12 @@
                 "name": "Avail primary node"
             },
             {
-                "url": "wss://mainnet.avail-rpc.com/",
-                "name": "Avail secondary node"
+                "url": "wss://avail-rpc.publicnode.com",
+                "name": "Allnodes node"
+            },
+            {
+                "url": "wss://rpc-avail.luckyfriday.io",
+                "name": "LuckyFriday node"
             }
         ],
         "explorers": [
@@ -10060,6 +10120,10 @@
             {
                 "url": "wss://rpc.mainnet.cere.network/ws",
                 "name": "Cere node"
+            },
+            {
+                "url": "wss://archive.mainnet.cere.network/ws",
+                "name": "Cere archive node"
             }
         ],
         "explorers": [
@@ -10279,10 +10343,6 @@
             {
                 "url": "https://1rpc.io/zksync2-era",
                 "name": "http node 2"
-            },
-            {
-                "url": "https://endpoints.omniatech.io/v1/zksync-era/mainnet/public",
-                "name": "http node 3"
             },
             {
                 "url": "wss://mainnet.era.zksync.io/ws",
@@ -10660,10 +10720,6 @@
         ],
         "nodes": [
             {
-                "url": "wss://collectives-westend-rpc.dwellir.com",
-                "name": "Dwellir node"
-            },
-            {
                 "url": "wss://westend-collectives-rpc.polkadot.io",
                 "name": "Parity node"
             }
@@ -10791,6 +10847,10 @@
             {
                 "url": "wss://coretime-polkadot.rotko.net",
                 "name": "Rotko node"
+            },
+            {
+                "url": "wss://coretime-polkadot-rpc.n.dwellir.com",
+                "name": "Dwellir node"
             }
         ],
         "explorers": [
@@ -10966,10 +11026,6 @@
             {
                 "url": "wss://polkadot-rpcnode.xode.net",
                 "name": "XodeCommunity node"
-            },
-            {
-                "url": "wss://xode-polkadot-rpc-01.zeeve.net/y0yxg038wn1fncc/rpc",
-                "name": "Zeeve node"
             }
         ],
         "icon": "https://raw.githubusercontent.com/novasamatech/nova-utils/master/icons/chains/gradient/Xode-Polkadot.svg",
