@@ -157,7 +157,7 @@ jobs:
 
       - name: Test the check
         run: |
-          pip install pytest==7.2.0
+          pip install pytest==8.4.2
           python -m pytest tests/checks --confcutdir tests/checks -q -p no:cacheprovider
 
   # The stable name to require in the master ruleset: the matrix job names follow the tested files.
