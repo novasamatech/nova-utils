@@ -1,8 +1,12 @@
 """Check that no node URL in a chains config carries a provider key.
 
 This repository is public and the clients read it as is, so a key written into a node URL is a
-leaked key: anyone can spend its quota. A key that the apps own is written as a placeholder such
-as {INFURA_API_KEY}; the apps substitute their built-in value when they open the connection.
+leaked key: anyone can spend its quota. A key that the apps own is written as the
+{DWELLIR_API_KEY} placeholder; the apps substitute their built-in value when they open the
+connection.
+
+Config versions older than FIRST_CHECKED_VERSION are frozen for old client releases and are not
+checked.
 
 Every part of a node URL is inspected (user info, host labels, path segments, query names and
 values, fragment). Anything that looks like a credential is an error unless that exact URL is in
@@ -38,6 +42,10 @@ MIN_SINGLE_CLASS_KEY_LENGTH = 24
 MIN_HOST_KEY_LENGTH = 20
 REDACTED_PREFIX_LENGTH = 4
 
+# Older chains/vNN directories are never edited, so their URLs cannot be fixed.
+FIRST_CHECKED_VERSION = 23
+VERSIONED_CHAINS_PATH = re.compile(r"(?:^|/)chains/v(\d+)/")
+
 KEY_CHARACTER_RUN = re.compile(r"[A-Za-z0-9_\-+=.~]+")
 # A host label that is one long hexadecimal value once its hyphens are dropped, such as a UUID.
 HEX_HOST_LABEL = re.compile(r"^[0-9a-f]{%d,}$" % MIN_SINGLE_CLASS_KEY_LENGTH, re.IGNORECASE)
@@ -48,9 +56,12 @@ KEY_LIKE_QUERY_NAME = re.compile(
 # The placeholders both apps can substitute, and the hosts each may be sent to: the apps put
 # their built-in key into any URL that names it, so a foreign host would simply receive the key.
 PLACEHOLDER_HOST_SUFFIXES = {
-    "{INFURA_API_KEY}": ".infura.io",
     "{DWELLIR_API_KEY}": ".dwellir.com",
 }
+# A URL that receives an app key must be encrypted and have a plain authority: URL libraries disagree
+# on characters such as "\\", and one of them would connect to a different host than the one checked.
+ENCRYPTED_SCHEMES = ("https", "wss")
+PLAIN_AUTHORITY = re.compile(r"[A-Za-z0-9.-]+(?::\d+)?")
 BRACE = re.compile(r"[{}]|%7b|%7d", re.IGNORECASE)
 
 
@@ -89,7 +100,8 @@ def host_key(hostname: str) -> str | None:
 
 def placeholder_problem(url: str) -> tuple[str, str] | None:
     """Only known placeholders, written exactly, and only on the host of their provider."""
-    hostname = urlsplit(url).hostname or ""
+    parts = urlsplit(url)
+    hostname = parts.hostname or ""
     remainder = url
 
     for placeholder, host_suffix in PLACEHOLDER_HOST_SUFFIXES.items():
@@ -99,16 +111,23 @@ def placeholder_problem(url: str) -> tuple[str, str] | None:
         if not hostname.endswith(host_suffix):
             return f"{placeholder} on a host that is not *{host_suffix}", placeholder
 
+        if parts.scheme not in ENCRYPTED_SCHEMES:
+            return f"{placeholder} in a URL that is not https or wss", placeholder
+
+        if not PLAIN_AUTHORITY.fullmatch(parts.netloc):
+            return f"{placeholder} in a URL with an unusual host part", placeholder
+
         remainder = remainder.replace(placeholder, "")
 
     brace = BRACE.search(remainder)
     if brace:
-        return "an unknown or malformed placeholder", remainder[brace.start():brace.start() + 24]
+        return "an unknown or malformed placeholder", remainder[brace.start():]
 
     return None
 
 
 def without_placeholders(url: str) -> str:
+    """Drop the app placeholders, so that they are not judged as keys."""
     for placeholder in PLACEHOLDER_HOST_SUFFIXES:
         url = url.replace(placeholder, "")
 
@@ -201,7 +220,11 @@ def load_false_positives(path: Path = FALSE_POSITIVES_PATH) -> frozenset[str]:
 
 def redact(url: str, part: str) -> str:
     """Show where the key is without printing it: the host and the first characters of the key."""
-    host = urlsplit(without_placeholders(url)).hostname or "?"
+    hostname = urlsplit(without_placeholders(url)).hostname or "?"
+    host = ".".join(
+        f"{label[:REDACTED_PREFIX_LENGTH]}..." if host_key(label) else label
+        for label in hostname.split(".")
+    )
 
     return f"{host}: {part[:REDACTED_PREFIX_LENGTH]}..."
 
@@ -228,13 +251,20 @@ def check(
     return errors, known
 
 
+def is_checked(path: Path) -> bool:
+    """Frozen config versions are left as they are."""
+    version = VERSIONED_CHAINS_PATH.search(path.as_posix())
+
+    return version is None or int(version.group(1)) >= FIRST_CHECKED_VERSION
+
+
 def main(paths: list[str]) -> int:
     """Print every error, and each baseline URL once per run however many files repeat it."""
     baseline, false_positives = load_baseline(), load_false_positives()
     errors, known = [], {}
 
-    for path in paths:
-        path_errors, path_known = check(Path(path), baseline, false_positives)
+    for path in filter(is_checked, map(Path, paths)):
+        path_errors, path_known = check(path, baseline, false_positives)
         errors += path_errors
         known.update(path_known)
 
@@ -246,7 +276,7 @@ def main(paths: list[str]) -> int:
 
     if errors:
         print(
-            "Use a keyless public node, or a placeholder such as {INFURA_API_KEY} for a key the apps own.\n"
+            "Use a keyless public node, or the {DWELLIR_API_KEY} placeholder for the Dwellir key the apps own.\n"
             "A harmless URL rejected by mistake goes into scripts/node_url_false_positives.txt.",
             file=sys.stderr,
         )

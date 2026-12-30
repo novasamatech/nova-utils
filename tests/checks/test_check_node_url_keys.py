@@ -27,7 +27,6 @@ CLEAN_URLS = [
     "https://1rpc.io/eth",
     "wss://polkadot.api.onfinality.io/public-ws",
     "wss://mainnet.zksync.io/zksync2-era/ws",
-    "wss://mainnet.infura.io/ws/v3/{INFURA_API_KEY}",
     "wss://api-polkadot-full.dwellir.com/{DWELLIR_API_KEY}",
     "wss://lb.drpc.org/ogws?network=ethereum",
     "wss://xode-polkadot-rpc-01.example.net/rpc",
@@ -64,18 +63,22 @@ KEYED_URLS = [
     f"wss://{UUID_KEY}.rpc.example.com",
     f"wss://host.example/ws#{HEX_KEY}",
     # placeholders the apps cannot substitute, or that would send their key to a foreign host
-    "wss://mainnet.infura.io/ws/v3/{infura_api_key}",
-    "wss://mainnet.infura.io/ws/v3/{INFURA_API_KEY",
-    "wss://mainnet.infura.io/ws/v3/{SOME_OTHER_KEY}",
-    "wss://mainnet.infura.io/ws/v3/%7BINFURA_API_KEY%7D",
-    "wss://mainnet.infura.io/ws?id={infura_api_key}",
-    "wss://mainnet.infura.io/ws?id={SOME_OTHER_KEY}x",
-    "wss://mainnet.infura.io/ws#{FOO_KEY}",
+    "wss://mainnet.infura.io/ws/v3/{INFURA_API_KEY}",
+    "wss://api.dwellir.com/{dwellir_api_key}",
+    "wss://api.dwellir.com/{DWELLIR_API_KEY",
+    "wss://api.dwellir.com/{SOME_OTHER_KEY}",
+    "wss://api.dwellir.com/%7BDWELLIR_API_KEY%7D",
+    "wss://api.dwellir.com/ws?id={SOME_OTHER_KEY}x",
+    "wss://api.dwellir.com/ws#{FOO_KEY}",
     "wss://{SOME_KEY}.example.com/ws",
-    "wss://host.example/ws/{INFURA_API_KEY}",
-    "wss://host.example/ws?apikey={INFURA_API_KEY}",
-    "wss://infura.io.example/ws/{INFURA_API_KEY}",
-    "wss://mainnet.infura.io/{DWELLIR_API_KEY}",
+    "wss://host.example/ws/{DWELLIR_API_KEY}",
+    "wss://host.example/ws?apikey={DWELLIR_API_KEY}",
+    "wss://dwellir.com.example/ws/{DWELLIR_API_KEY}",
+    # an app key in clear text, or sent to the host one URL library reads and the check does not
+    "ws://api.dwellir.com/{DWELLIR_API_KEY}",
+    "http://api.dwellir.com/{DWELLIR_API_KEY}",
+    "https://evil.example\\.dwellir.com/{DWELLIR_API_KEY}",
+    "https://user@api.dwellir.com/{DWELLIR_API_KEY}",
     # whitespace
     "wss://rpc.polkadot.io ",
 ]
@@ -150,8 +153,24 @@ def test_false_positive_list_exempts_the_exact_url_only(tmp_path):
     assert known == {}
 
 
+def test_key_in_the_host_is_not_printed(tmp_path):
+    path = write_config(tmp_path, [chain(f"wss://{HEX_KEY}.rpc.example.com/ws")])
+
+    errors, _ = keys.check(path, baseline=frozenset())
+
+    assert len(errors) == 1
+    assert HEX_KEY not in errors[0]
+
+
+def test_frozen_versions_are_not_checked():
+    assert not keys.is_checked(Path("chains/v22/chains.json"))
+    assert keys.is_checked(Path("chains/v23/chains.json"))
+    assert keys.is_checked(Path("chains/v24/chains_dev.json"))
+    assert keys.is_checked(Path("chains/chains.json"))
+
+
 def repository_node_urls():
-    for path in sorted((REPOSITORY / "chains").rglob("*.json")):
+    for path in filter(keys.is_checked, sorted((REPOSITORY / "chains").rglob("*.json"))):
         for _, url in keys.node_urls(json.loads(path.read_text(encoding="utf-8"))):
             yield url
 

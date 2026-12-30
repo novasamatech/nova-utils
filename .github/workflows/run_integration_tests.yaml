@@ -46,22 +46,18 @@ jobs:
           files: |
             ${{ env.PREVIOUS_CHAINS_JSON_PATH }}
 
-      - name: Generate test paths
-        run: |
-          if [[ "${{ steps.current.outputs.any_changed }}" == 'true' ]]; then
-            echo "TEST_PATHS=${{ env.CHAINS_JSON_PATH }}" >> $GITHUB_ENV
-          fi
-          if [[ "${{ steps.previous.outputs.any_changed }}" == 'true' ]]; then
-            if [[ -n "${{ env.TEST_PATHS }}" ]]; then
-              echo "TEST_PATHS=${{ env.TEST_PATHS }},${{ env.PREVIOUS_CHAINS_JSON_PATH }}" >> $GITHUB_ENV
-            else
-              echo "TEST_PATHS=${{ env.PREVIOUS_CHAINS_JSON_PATH }}" >> $GITHUB_ENV
-            fi
-          fi
+      # One matrix entry per changed file.
       - name: Set matrix
         id: set-matrix
         run: |
-          echo "::set-output name=matrix::{\"test_path\": [\"${TEST_PATHS}\"]}"
+          paths=()
+          if [[ "${{ steps.current.outputs.any_changed }}" == 'true' ]]; then
+            paths+=("\"${CHAINS_JSON_PATH}\"")
+          fi
+          if [[ "${{ steps.previous.outputs.any_changed }}" == 'true' ]]; then
+            paths+=("\"${PREVIOUS_CHAINS_JSON_PATH}\"")
+          fi
+          (IFS=,; echo "matrix={\"test_path\": [${paths[*]}]}" >> "$GITHUB_OUTPUT")
 
 
   integration-tests:
@@ -143,17 +139,39 @@ jobs:
           body-file: ${{ env.BODY_FILE }}
           edit-mode: replace
 
+  # Needs no secrets, so it runs on pull requests from forks too.
+  node-url-keys:
+    name: Node URLs carry no provider keys
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Check node URLs
+        run: git ls-files 'chains/*.json' | xargs python3 scripts/check_node_url_keys.py
+
+      - name: Test the check
+        run: |
+          pip install pytest==7.2.0
+          python -m pytest tests/checks --confcutdir tests/checks -q -p no:cacheprovider
+
   # The stable name to require in the master ruleset: the matrix job names follow the tested files.
   integration-tests-result:
     name: Integration tests
     runs-on: ubuntu-latest
-    needs: [prepare-matrix, integration-tests]
+    needs: [prepare-matrix, integration-tests, node-url-keys]
     if: always()
     steps:
       - name: Require the test jobs to succeed or to be skipped
         env:
           PREPARE: ${{ needs.prepare-matrix.result }}
           TESTS: ${{ needs.integration-tests.result }}
+          KEYS: ${{ needs.node-url-keys.result }}
         run: |
-          echo "prepare-matrix: $PREPARE, integration-tests: $TESTS"
-          [[ "$PREPARE" == "success" ]] && [[ "$TESTS" == "success" || "$TESTS" == "skipped" ]]
+          echo "prepare-matrix: $PREPARE, integration-tests: $TESTS, node-url-keys: $KEYS"
+          [[ "$PREPARE" == "success" ]] && [[ "$KEYS" == "success" ]] && [[ "$TESTS" == "success" || "$TESTS" == "skipped" ]]

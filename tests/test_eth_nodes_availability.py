@@ -7,7 +7,7 @@ from web3 import Web3
 from tests.data.setting_data import collect_rpc_nodes_for_chains, get_ethereum_chain
 
 # The nodes the tested ones are compared with, in order of preference. They must be keyless: this
-# repository is public. A tested node is never compared with a reference of its own provider.
+# repository is public. A tested node is never compared with a reference on its own host.
 REFERENCE_ETH_WSS_NODES = os.environ.get(
     'REFERENCE_ETH_WSS_NODES', 'wss://ethereum-rpc.publicnode.com,wss://0xrpc.io/eth'
 ).split(',')
@@ -15,7 +15,9 @@ REFERENCE_ETH_WSS_NODES = os.environ.get(
 
 def reference_node_for(url):
     host = urlparse(url).hostname
-    return next(node for node in REFERENCE_ETH_WSS_NODES if urlparse(node).hostname != host)
+    reference = next((node for node in REFERENCE_ETH_WSS_NODES if urlparse(node).hostname != host), None)
+    assert reference, f"REFERENCE_ETH_WSS_NODES has no node on a host other than {host}"
+    return reference
 
 
 task_ids = [
