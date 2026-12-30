@@ -27,6 +27,17 @@ Promotion tools:
 - chains: `chains/apply_dev_to_prod.py` — opens `chains.json`/`chains_dev.json` by bare filename, so run it from inside the version directory.
 - xcm: `make update-xcm-to-prod` — needs `DEV_XCM_JSON_PATH`, `XCM_JSON_PATH`, `DEV_CHAINS_JSON_PATH`; prompts y/n per change.
 
+## Node URLs carry no provider keys
+
+The repository is public, so a key written into a node URL is a leaked key. Use a keyless public node. The Dwellir key the apps own is written as the `{DWELLIR_API_KEY}` placeholder on an `https`/`wss` URL of `*.dwellir.com`; both apps substitute it at connection time. `{INFURA_API_KEY}` is legacy: the current apps do not substitute it, so do not add it. Any other placeholder leaves the node unusable, and a known one on another host would send the apps' key to that host.
+
+`pre-commit` runs `scripts/check_node_url_keys.py` over `chains/**/*.json` (versions older than v23 are frozen and skipped; CI runs it too) and fails on anything in a node URL that looks like a credential (user info, host, path, query, fragment). It is a strict heuristic, not a proof:
+
+- `scripts/known_keyed_node_urls.txt` lists, by hash, the keyed URLs that predate the check; they are printed as warnings. That file only shrinks — never add a line to make the check pass, and delete a line when its URL leaves the configs (a test enforces it).
+- `scripts/node_url_false_positives.txt` lists, in full, harmless URLs the heuristic rejects by mistake. Adding a line there is a reviewed decision.
+
+The tests of the check (`tests/checks`) run in `pre-commit` too; `make test-checks` runs them locally.
+
 ## Generated files — never edit by hand
 
 - `chains/README.md` ← `make generate_network_list`
